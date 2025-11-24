@@ -20,7 +20,7 @@ A Python implementation of a **Statistical Arbitrage (StatArb)** strategy using 
 
 1.  Clone the repository:
     ```bash
-    git clone [https://github.com/YOUR_USERNAME/pairs-trading-strategy.git](https://github.com/ShreyashDhakate/pairs-trading-strategy.git)
+    git clone [https://github.com/ShreyashDhakate/pairs-trading-strategy.git](https://github.com/ShreyashDhakate/pairs-trading-strategy.git)
     cd pairs-trading-strategy
     ```
 
